@@ -1,0 +1,36 @@
+easyEditor Attribution License 1.0
+
+Copyright (c) 2026 TOP
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to use,
+copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do
+so, for personal, internal, educational, and commercial purposes, subject to
+the following conditions:
+
+1. The above copyright notice and this license text must be included in all
+   copies or substantial portions of the Software, including source and
+   redistributed builds.
+
+2. Any distributed, hosted, embedded, or publicly accessible version of the
+   Software that renders the editor UI must keep a visible attribution notice
+   stating "Powered by Yellow Finger" and linking to
+   https://yellow-finger.com/ in a
+   new tab, or another substantially equivalent notice approved by the
+   original author.
+
+3. You may add your own branding and modify the Software, but you may not
+   remove, hide, obscure, or misrepresent the origin attribution required by
+   Section 2.
+
+4. This license does not grant trademark rights except as necessary to satisfy
+   the required attribution described above.
+
+5. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+   FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+   DEALINGS IN THE SOFTWARE.

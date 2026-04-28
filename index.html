@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>easyEditor</title>
+    <link rel="stylesheet" href="./easyEditor.css">
+  </head>
+  <body class="easy-editor-demo-page">
+    <main class="easy-editor-demo">
+      <form id="demoForm" class="easy-editor-demo__form">
+        <section class="easy-editor-demo__panel">
+          <div class="easy-editor-demo__instance">
+            <div class="easy-editor-demo__instance-head">
+              <strong>Demo Editor</strong>
+            </div>
+            <div id="demoEditor"></div>
+          </div>
+        </section>
+
+        <section class="easy-editor-demo__usage">
+          <div class="easy-editor-demo__controls easy-editor-demo__controls--bottom">
+            <button id="sharedCancel" class="ghost-button" type="button">Cancel</button>
+            <button id="sharedSave" class="primary-button" type="submit">Submit</button>
+          </div>
+        </section>
+      </form>
+
+      <section class="easy-editor-demo__usage">
+        <strong>Submitted FormData</strong>
+        <pre id="sharedJsonOutput" class="easy-editor-demo__code">{}</pre>
+      </section>
+    </main>
+
+    <script src="./easyEditor.js"></script>
+    <script>
+      const demoForm = document.getElementById("demoForm");
+      const sharedJsonOutput = document.getElementById("sharedJsonOutput");
+
+      easyEditor.mount("demoEditor", {
+        editorId: "demoEditor",
+        width: 756,
+        height: 500,
+        sharedSaveButtonId: "sharedSave",
+        sharedCancelButtonId: "sharedCancel",
+        previewOnSave: false,
+      });
+
+      demoForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+        const formData = new FormData(demoForm);
+        const payload = {};
+
+        for (const [key, value] of formData.entries()) {
+          payload[key] = value;
+        }
+
+        sharedJsonOutput.textContent = JSON.stringify(payload, null, 2);
+      });
+    </script>
+  </body>
+</html>
